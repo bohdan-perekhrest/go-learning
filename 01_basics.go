@@ -41,7 +41,7 @@ func main() {
     var int16Val int16 = 32767       // -32768 to 32767
     var int32Val int32 = 2147483647  // -2^31 to 2^31-1
     var int64Val int64 = 9223372036854775807 // -2^63 to 2^63-1
-    
+
     var uint8Val uint8 = 255         // 0 to 255
     var uint16Val uint16 = 65535     // 0 to 65535
     var uint32Val uint32 = 4294967295 // 0 to 2^32-1
@@ -136,11 +136,11 @@ func main() {
     fmt.Printf("Mixed: %s, %d, %t\n", a, b, c)
 
     fmt.Println("\n=== DATA TYPES ===")
-    fmt.Printf("int8: %d, int16: %d, int32: %d, int64: %d\n", 
+    fmt.Printf("int8: %d, int16: %d, int32: %d, int64: %d\n",
                int8Val, int16Val, int32Val, int64Val)
-    fmt.Printf("uint8: %d, uint16: %d, uint32: %d, uint64: %d\n", 
+    fmt.Printf("uint8: %d, uint16: %d, uint32: %d, uint64: %d\n",
                uint8Val, uint16Val, uint32Val, uint64Val)
-    fmt.Printf("int: %d, uint: %d, uintptr: %d\n", 
+    fmt.Printf("int: %d, uint: %d, uintptr: %d\n",
                intVal, uintVal, uintptrVal)
     fmt.Printf("float32: %f, float64: %f\n", float32Val, float64Val)
     fmt.Printf("complex64: %v, complex128: %v\n", complex64Val, complex128Val)
@@ -161,9 +161,9 @@ func main() {
     fmt.Printf("Pi: %f\n", pi)
     fmt.Printf("Greeting: %s\n", greeting)
     fmt.Printf("Max users: %d\n", maxUsers)
-    fmt.Printf("Status: Active=%d, Inactive=%d, Pending=%d\n", 
+    fmt.Printf("Status: Active=%d, Inactive=%d, Pending=%d\n",
                statusActive, statusInactive, statusPending)
-    fmt.Printf("Days: Sunday=%d, Monday=%d, Saturday=%d\n", 
+    fmt.Printf("Days: Sunday=%d, Monday=%d, Saturday=%d\n",
                Sunday, Monday, Saturday)
     fmt.Printf("Bytes: KB=%d, MB=%d, GB=%d\n", KB, MB, GB)
 
